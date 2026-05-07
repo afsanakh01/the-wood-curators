@@ -9,6 +9,9 @@ import { Badge } from "@/components/ui/badge";
 import { Trees, Wrench, Menu, X, ArrowRight, CheckCircle2, MapPin } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
+// Hero background
+import heroBg from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (2).jpeg";
+
 // Import Gallery Images
 import img0 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM.jpeg";
 import img1 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (1).jpeg";
@@ -38,74 +41,84 @@ export default function Home() {
     <div className="flex flex-col min-h-screen font-sans bg-background text-foreground selection:bg-primary selection:text-primary-foreground">
       
       {/* Navigation */}
-      <nav className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-        <div className="container mx-auto px-4 h-20 flex items-center justify-between">
+      <nav className="sticky top-0 z-50 w-full bg-[#1a1208]">
+        <div className="container mx-auto px-4 h-16 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
-            <span className="font-serif text-2xl font-semibold tracking-tight text-primary">The Wood Curators</span>
+            <span className="font-serif text-xl font-semibold tracking-tight text-[#c8922a]">The Wood Curators</span>
           </Link>
           
           <div className="hidden md:flex items-center gap-8">
-            <a href="#about" className="text-sm font-medium hover:text-primary transition-colors">ABOUT</a>
-            <a href="#products" className="text-sm font-medium hover:text-primary transition-colors">PRODUCTS</a>
-            <a href="#services" className="text-sm font-medium hover:text-primary transition-colors">SERVICES</a>
-            <a href="#why-us" className="text-sm font-medium hover:text-primary transition-colors">WHY US</a>
-            <a href="#gallery" className="text-sm font-medium hover:text-primary transition-colors">GALLERY</a>
+            <a href="#about" className="text-sm font-medium text-white/80 hover:text-white transition-colors tracking-wider">ABOUT</a>
+            <a href="#products" className="text-sm font-medium text-white/80 hover:text-white transition-colors tracking-wider">PRODUCTS</a>
+            <a href="#services" className="text-sm font-medium text-white/80 hover:text-white transition-colors tracking-wider">SERVICES</a>
+            <a href="#why-us" className="text-sm font-medium text-white/80 hover:text-white transition-colors tracking-wider">WHY US</a>
+            <a href="#gallery" className="text-sm font-medium text-white/80 hover:text-white transition-colors tracking-wider">GALLERY</a>
             <a href="#contact" className="hidden lg:inline-flex">
-              <Button>CONTACT</Button>
+              <button className="ml-2 px-5 py-2 bg-[#c8922a] text-white text-sm font-semibold tracking-widest rounded hover:bg-[#b07d20] transition-colors">CONTACT</button>
             </a>
           </div>
 
-          <button className="md:hidden p-2" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
+          <button className="md:hidden p-2 text-white" onClick={() => setMobileMenuOpen(!mobileMenuOpen)}>
             {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
         
         {/* Mobile menu */}
         {mobileMenuOpen && (
-          <div className="md:hidden border-t border-border bg-background p-4 flex flex-col gap-4">
-            <a href="#about" onClick={() => setMobileMenuOpen(false)} className="text-sm font-medium">ABOUT</a>
-            <a href="#products" onClick={() => setMobileMenuOpen(false)} className="text-sm font-medium">PRODUCTS</a>
-            <a href="#services" onClick={() => setMobileMenuOpen(false)} className="text-sm font-medium">SERVICES</a>
-            <a href="#why-us" onClick={() => setMobileMenuOpen(false)} className="text-sm font-medium">WHY US</a>
-            <a href="#gallery" onClick={() => setMobileMenuOpen(false)} className="text-sm font-medium">GALLERY</a>
+          <div className="md:hidden border-t border-white/10 bg-[#1a1208] p-4 flex flex-col gap-4">
+            <a href="#about" onClick={() => setMobileMenuOpen(false)} className="text-sm font-medium text-white/80 tracking-wider">ABOUT</a>
+            <a href="#products" onClick={() => setMobileMenuOpen(false)} className="text-sm font-medium text-white/80 tracking-wider">PRODUCTS</a>
+            <a href="#services" onClick={() => setMobileMenuOpen(false)} className="text-sm font-medium text-white/80 tracking-wider">SERVICES</a>
+            <a href="#why-us" onClick={() => setMobileMenuOpen(false)} className="text-sm font-medium text-white/80 tracking-wider">WHY US</a>
+            <a href="#gallery" onClick={() => setMobileMenuOpen(false)} className="text-sm font-medium text-white/80 tracking-wider">GALLERY</a>
             <a href="#contact" onClick={() => setMobileMenuOpen(false)}>
-              <Button className="w-full mt-2">CONTACT</Button>
+              <button className="w-full mt-2 px-5 py-2 bg-[#c8922a] text-white text-sm font-semibold tracking-widest rounded">CONTACT</button>
             </a>
           </div>
         )}
       </nav>
 
       {/* Hero Section */}
-      <section className="relative pt-24 pb-32 lg:pt-36 lg:pb-40 overflow-hidden">
-        <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary/10 via-background to-background"></div>
-        <div className="container mx-auto px-4 text-center max-w-4xl relative z-10">
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+        {/* Background image — use <img> for precise object-position control */}
+        <img
+          src={heroBg}
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 w-full h-full object-cover"
+          style={{ objectPosition: "50% 35%" }}
+        />
+        {/* Dark overlay */}
+        <div className="absolute inset-0 bg-black/50" />
+
+        <div className="relative z-10 container mx-auto px-4 text-center max-w-4xl">
           <div className="flex items-center justify-center gap-3 mb-8">
-            <Badge variant="secondary" className="bg-secondary/10 text-secondary border-none px-3 py-1 text-xs">
-              <span className="mr-1">🪴</span> PLANTER BOXES
-            </Badge>
-            <Badge variant="outline" className="border-primary/20 text-primary px-3 py-1 text-xs">
-              <span className="mr-1">🔧</span> HANDYMAN SERVICES
-            </Badge>
+            <span className="border border-white/30 text-white/90 px-4 py-1.5 text-xs tracking-widest rounded-full backdrop-blur-sm">
+              🪴 PLANTER BOXES
+            </span>
+            <span className="border border-white/30 text-white/90 px-4 py-1.5 text-xs tracking-widest rounded-full backdrop-blur-sm">
+              🔧 HANDYMAN SERVICES
+            </span>
           </div>
           
-          <h1 className="text-5xl md:text-7xl font-serif font-medium tracking-tight text-foreground mb-6 text-balance leading-tight">
-            Crafted from Nature. <br/> Built to Last.
+          <h1 className="text-5xl md:text-7xl font-serif font-medium tracking-tight text-white mb-6 leading-tight">
+            Crafted from Nature.<br/> Built to Last.
           </h1>
           
-          <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl mx-auto text-balance">
+          <p className="text-lg md:text-xl text-white/75 mb-10 max-w-2xl mx-auto">
             Premium handcrafted wooden planter boxes and quality handyman services, made with care in New Zealand.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <a href="#products">
-              <Button size="lg" className="w-full sm:w-auto h-12 px-8 text-base">
-                SHOP NOW <ArrowRight className="ml-2 h-4 w-4" />
-              </Button>
+              <button className="px-8 py-3 bg-[#c8922a] text-white text-sm font-semibold tracking-widest hover:bg-[#b07d20] transition-colors">
+                SHOP NOW
+              </button>
             </a>
             <a href="#about">
-              <Button size="lg" variant="outline" className="w-full sm:w-auto h-12 px-8 text-base bg-transparent hover:bg-muted/50">
+              <button className="px-8 py-3 border border-white/50 text-white text-sm font-semibold tracking-widest hover:bg-white/10 transition-colors">
                 OUR STORY
-              </Button>
+              </button>
             </a>
           </div>
         </div>
