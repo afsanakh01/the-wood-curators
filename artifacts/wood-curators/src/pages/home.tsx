@@ -3,6 +3,8 @@ import { motion } from "framer-motion";
 import { Menu, X, Leaf, Hand, MessageSquare } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
+import logoMain from "@assets/wood_curators_logo_nobg.png";
+
 import ww0 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM.jpeg";
 import ww1 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (1).jpeg";
 import ww2 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (2).jpeg";
@@ -117,7 +119,6 @@ export default function Home() {
     },
   ];
 
-  const logoClass = isScrolled ? "text-primary" : "text-[#FAF6F0]";
   const navLinkClass = isScrolled
     ? "text-foreground hover:text-accent"
     : "text-white/90 hover:text-[#C68642]";
@@ -139,9 +140,11 @@ export default function Home() {
       >
         <div className="container mx-auto px-6 md:px-12 flex justify-between items-center">
           <a href="#" className="flex items-center">
-            <span className={`font-serif text-xl font-semibold tracking-widest transition-colors duration-300 ${logoClass}`}>
-              The WOOD Curators
-            </span>
+            <img
+              src={logoMain}
+              alt="The WOOD Curators"
+              className="h-16 w-auto"
+            />
           </a>
 
           {/* Desktop Nav */}
@@ -196,7 +199,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <img
             src={img5}
-            alt="Handcrafted rustic planter box with red dahlias"
+            alt="Handcrafted rustic planter box"
             className="w-full h-[115%] object-cover object-top"
           />
           <div className="absolute inset-0 bg-[#3E1F00]/55 mix-blend-multiply" />
@@ -313,16 +316,16 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-50px" }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
-                className="group flex flex-col bg-card"
+                className="group flex flex-col"
               >
-                <div className="relative aspect-square overflow-hidden bg-muted">
+                <div className="relative aspect-square overflow-hidden rounded-2xl bg-black">
                   <img
                     src={product.image}
                     alt={product.name}
                     className="w-full h-[115%] object-cover object-top transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
-                <div className="p-8 flex flex-col flex-grow items-start border border-t-0 border-border">
+                <div className="pt-6 pb-8 flex flex-col flex-grow items-start">
                   <h3 className="text-2xl font-serif text-primary mb-2">{product.name}</h3>
                   <p className="text-foreground/70 mb-6 flex-grow">{product.description}</p>
                   <div className="flex items-center justify-between w-full mt-auto">
@@ -460,14 +463,13 @@ export default function Home() {
                 whileInView={{ opacity: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: i * 0.1 }}
-                className="break-inside-avoid overflow-hidden"
+                className="break-inside-avoid"
               >
-                <div className="overflow-hidden">
+                <div className="overflow-hidden rounded-2xl bg-black">
                   <img
                     src={img}
                     alt={`Our work ${i + 1}`}
                     className="w-full h-auto object-cover object-top hover:scale-105 transition-transform duration-700 ease-out"
-                    style={{ clipPath: "inset(0 0 12% 0)" }}
                   />
                 </div>
               </motion.div>
@@ -491,9 +493,9 @@ export default function Home() {
                 whileInView={{ opacity: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: i * 0.15 }}
-                className="break-inside-avoid overflow-hidden"
+                className="break-inside-avoid"
               >
-                <div className="overflow-hidden">
+                <div className="overflow-hidden rounded-2xl bg-black">
                   <img
                     src={img}
                     alt={`Handyman work ${i + 1}`}
