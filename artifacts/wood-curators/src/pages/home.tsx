@@ -3,34 +3,23 @@ import { motion } from "framer-motion";
 import { Menu, X, Leaf, Hand, MessageSquare } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-import logoMain from "@assets/wood_curators_logo_nobg.png";
-
-import ww0 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM.jpeg";
-import ww1 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (1).jpeg";
-import ww2 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (2).jpeg";
-import ww3 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (3).jpeg";
-import ww4 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (4).jpeg";
-import ww5 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (5).jpeg";
-import ww6 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (6).jpeg";
-import ww7 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (7).jpeg";
-import ww8 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (8).jpeg";
-
-const img1 = ww0;
-const img2 = ww1;
-const img3 = ww2;
-const img4 = ww3;
-const img5 = ww4;
-const imgHero = ww5;
-const ow1 = ww0;
-const ow2 = ww1;
-const ow3 = ww2;
-const ow4 = ww3;
-const ow5 = ww4;
-const ow6 = ww5;
-const ow7 = ww6;
-const ow8 = ww7;
-const hm1 = ww7;
-const hm2 = ww8;
+import logoMain from "@assets/logo_main_transparent_1778284042715.png";
+import img1 from "@assets/planter_box_1__1777597075753_1778284042711.png";
+import img2 from "@assets/planter_box_2__1777597075754_1778284042711.png";
+import img3 from "@assets/planter_box_3_1777597075754_1778284042710.png";
+import img4 from "@assets/planter_box_4_1777597075755_1778284042710.png";
+import img5 from "@assets/planter_box_5_1777597075755_1778284042709.png";
+import imgHero from "@assets/hero_planter_box_1777609845681_1778284042715.png";
+import ow1 from "@assets/our_work_1_1777611124161_1778284042714.png";
+import ow2 from "@assets/our_work_2_1777611124162_1778284042714.png";
+import ow3 from "@assets/our_work_3_1777611124163_1778284042713.png";
+import ow4 from "@assets/our_work_4_1777611124164_1778284042713.png";
+import ow5 from "@assets/our_work_5_1777611124164_1778284042713.png";
+import ow6 from "@assets/our_work_6_1777611124165_1778284042712.png";
+import ow7 from "@assets/our_work_7_1778284042712.jpeg";
+import ow8 from "@assets/our_work_8_1778284042712.jpeg";
+import hm1 from "@assets/work_images/WhatsApp Image 2026-05-05 at 5.54.37 PM (7).jpeg";
+import hm2 from "@assets/WhatsApp_Image_2026-05-04_at_3.37.04_PM_(1)_1777871410777_1778284042708.jpeg";
 
 const WHATSAPP_NUMBER = "64223884470";
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
@@ -199,7 +188,7 @@ export default function Home() {
         <div className="absolute inset-0 z-0">
           <img
             src={img5}
-            alt="Handcrafted rustic planter box"
+            alt="Handcrafted rustic planter box with red dahlias"
             className="w-full h-[115%] object-cover object-top"
           />
           <div className="absolute inset-0 bg-[#3E1F00]/55 mix-blend-multiply" />
