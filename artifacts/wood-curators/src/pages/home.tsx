@@ -506,7 +506,7 @@ export default function Home() {
         />
         <div className="py-10 text-center space-y-2 text-sm uppercase tracking-widest text-primary font-medium bg-[#F9F5EE]">
           <p>hello@thewoodcurators.co.nz</p>
-          <p>WhatsApp: 022 388 4470</p>
+          <p>WhatsApp: 0223884470</p>
           <p>New Zealand</p>
         </div>
       </section>
