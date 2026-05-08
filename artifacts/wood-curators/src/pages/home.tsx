@@ -475,7 +475,7 @@ export default function Home() {
           </div>
 
           <div className="columns-1 sm:columns-2 gap-6 space-y-6">
-            {[hm1, hm2].map((img, i) => (
+            {[hm2].map((img, i) => (
               <motion.div
                 key={i}
                 initial={{ opacity: 0 }}
