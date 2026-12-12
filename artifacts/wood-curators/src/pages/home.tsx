@@ -24,6 +24,25 @@ import hm2 from "@assets/WhatsApp_Image_2026-05-04_at_3.37.04_PM_(1)_17778714107
 const WHATSAPP_NUMBER = "64223884470";
 const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}`;
 
+const newWork = [
+  { src: "/black-wooden-planter-boxes-set-of-three.jpg", name: "Black Wooden Planter Boxes (Set of 3)", price: "$150 NZD", alt: "Set of three handmade black-stained wooden planter boxes in different sizes" },
+  { src: "/raised-wooden-planter-box-black-legs.jpg", name: "Raised Wooden Planter Box with Black Legs", price: "$30 NZD", alt: "Handmade raised wooden planter box in natural pine on black angled legs" },
+  { src: "/5-step-plant-stand.jpg", name: "5-Step Plant Stand", price: "$90 NZD", alt: "Handmade black wooden 5-step plant stand with an X-shaped frame" },
+  { src: "/tiered-plant-stand-wood-slice-tops.jpg", name: "Tiered Plant Stand with Wood Slice Tops", price: "$50 NZD", alt: "Handmade tiered wooden plant stand with round wood-slice tops and black posts" },
+  { src: "/black-a-frame-ladder-plant-stand.jpg", name: "Black A-Frame Ladder Plant Stand", price: "$120 NZD", alt: "Handmade black wooden A-frame ladder plant stand with five shelves" },
+  { src: "/zigzag-wall-shelf-black-four-tier.jpg", name: "Zigzag Wall Shelf, Black Four-Tier (Pair)", price: "$70 NZD", alt: "Pair of handmade black zigzag wall shelves with four staggered levels" },
+  { src: "/zigzag-wall-shelf-black-three-tier.jpg", name: "Zigzag Wall Shelf, Black Three-Tier", price: "$25 NZD", alt: "Handmade black three-tier zigzag wall shelf" },
+  { src: "/natural-wood-multi-tier-wall-shelf.jpg", name: "Natural Wood Multi-Tier Wall Shelf", price: "$60 NZD", alt: "Handmade natural wood multi-tier wall shelf" },
+  { src: "/black-frame-wall-shelf-with-hook.jpg", name: "Black Frame Wall Shelf with Hook", price: "$40 NZD", alt: "Handmade black wooden frame wall shelf with a hook" },
+  { src: "/tall-black-frame-wall-shelf.jpg", name: "Tall Black Frame Wall Shelf", price: "$40 NZD", alt: "Handmade tall black wooden frame wall shelf" },
+  { src: "/white-interlocking-cube-wall-shelf.jpg", name: "White Interlocking Cube Wall Shelf", price: "$50 NZD", alt: "Handmade white interlocking cube wall shelf" },
+  { src: "/black-interlocking-cube-wall-shelf.jpg", name: "Black Interlocking Cube Wall Shelf", price: "$80 NZD", alt: "Handmade black interlocking cube wall shelf" },
+  { src: "/handmade-3-cube-interlocking-wall-shelf.jpg", name: "Handmade 3-Cube Interlocking Wall Shelf", price: "$50 NZD", alt: "Handmade natural wood 3-cube interlocking wall shelf" },
+  { src: "/hexagon-interlock-wall-shelf.jpg", name: "Hexagon Interlock Wall Shelf (Pair)", price: "$60 NZD", alt: "Pair of handmade black hexagon wall shelves with interlocking dividers" },
+  { src: "/hexagon-wall-shelf-5-pieces.jpg", name: "Hexagon Wall Shelf, 5 Pieces", price: "$100 NZD", alt: "Set of five handmade black hexagon wall shelves" },
+  { src: "/3d-book-shelf.jpg", name: "3D Book Shelf", price: "$140 NZD", alt: "Handmade tree-style 3D bookshelf in a dark wood finish" },
+];
+
 export default function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -444,6 +463,29 @@ export default function Home() {
             <div className="w-12 h-1 bg-accent mx-auto" />
           </div>
 
+          <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6 mb-6">
+  {newWork.map((item, i) => (
+    <motion.div
+      key={item.src}
+      initial={{ opacity: 0 }}
+      whileInView={{ opacity: 1 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.8, delay: (i % 3) * 0.1 }}
+      className="break-inside-avoid"
+    >
+      <div className="overflow-hidden rounded-2xl bg-white shadow-sm">
+        <img src={item.src} alt={item.alt} loading="lazy" className="w-full h-auto object-cover" />
+        <div className="px-5 pt-4 flex items-center justify-between gap-4">
+          <h3 className="text-lg font-serif text-primary">{item.name}</h3>
+          <span className="text-base font-semibold text-[#3E1F00] whitespace-nowrap">{item.price}</span>
+        </div>
+        <a href="#contact" className="block px-5 pt-1 pb-4 text-xs uppercase tracking-widest text-accent hover:text-primary">
+          Enquire to order →
+        </a>
+      </div>
+    </motion.div>
+  ))}
+</div>
           <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
             {[ow1, ow2, ow3, ow4, ow5, ow6, ow7, ow8].map((img, i) => (
               <motion.div
