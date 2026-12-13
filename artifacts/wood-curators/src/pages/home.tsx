@@ -487,7 +487,7 @@ export default function Home() {
         <img src={item.src} alt={item.alt} loading="lazy" className="w-full h-auto object-cover" />
         <div className="px-5 pt-4 flex items-center justify-between gap-4">
           <h3 className="text-lg font-serif text-primary">{item.name}</h3>
-          {item.price && <span className="text-base font-semibold text-[#3E1F00] whitespace-nowrap">{item.price}</span>
+          {item.price && <span className="text-base font-semibold text-[#3E1F00] whitespace-nowrap">{item.price}</span> }
         </div>
         <a href="#contact" className="block px-5 pt-1 pb-4 text-xs uppercase tracking-widest text-accent hover:text-primary">
           Enquire to order →
