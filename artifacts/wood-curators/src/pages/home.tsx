@@ -163,7 +163,7 @@ export default function Home() {
                 href={`#${id}`}
                 className={`text-sm uppercase tracking-widest transition-colors duration-300 ${navLinkClass}`}
               >
-                {id === "why-us" ? "Why Us" : id.charAt(0).toUpperCase() + id.slice(1)}
+                {id === "why-us" ? "Why Us" : id === "gallery" ? "Our Work" : id.charAt(0).toUpperCase() + id.slice(1)}
               </a>
             ))}
             <a
