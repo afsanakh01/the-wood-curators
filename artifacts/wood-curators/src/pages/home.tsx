@@ -41,6 +41,16 @@ const newWork = [
   { src: "/hexagon-interlock-wall-shelf.jpg", name: "Hexagon Interlock Wall Shelf (Pair)", price: "$60 NZD", alt: "Pair of handmade black hexagon wall shelves with interlocking dividers" },
   { src: "/hexagon-wall-shelf-5-pieces.jpg", name: "Hexagon Wall Shelf, 5 Pieces", price: "$100 NZD", alt: "Set of five handmade black hexagon wall shelves" },
   { src: "/3d-book-shelf.jpg", name: "3D Book Shelf", price: "$140 NZD", alt: "Handmade tree-style 3D bookshelf in a dark wood finish" },
+    { src: "/black-staggered-wall-shelf-four-level.jpg", name: "Black Staggered Wall Shelf, Four-Level", price: "$40 NZD", alt: "Handmade black staggered wall shelf with four offset shelves" },
+  { src: "/black-raised-planter-box-chunky-legs.jpg", name: "Black Raised Planter Box with Chunky Legs", price: "$25 NZD", alt: "Handmade black raised planter box with thick corner legs and a natural wood interior" },
+  { src: "/long-black-planter-box-with-divider.jpg", name: "Long Black Planter Box with Divider", price: "$210 NZD", alt: "Handmade long black planter box with a centre divider and corner posts" },
+  { src: "/black-raised-planter-box-tall-legs.jpg", name: "Black Raised Planter Box with Tall Legs", price: "$90 NZD", alt: "Handmade tall black planter box on four tall legs" },
+  { src: "/black-three-level-post-shelf.jpg", name: "Black Three-Level Post Shelf", price: "$30 NZD", alt: "Handmade black wall shelf with three levels joined by vertical posts" },
+  { src: "/black-diagonal-step-wall-shelf.jpg", name: "Black Diagonal Step Wall Shelf", price: "$30 NZD", alt: "Handmade black wall shelf with three steps on a diagonal spine" },
+  { src: "/black-diamond-wall-shelf.jpg", name: "Black Diamond Wall Shelf", price: "$70 NZD", alt: "Handmade black diamond-shaped wall shelf with four compartments" },
+  { src: "/natural-wood-tall-three-box-plant-shelf.jpg", name: "Natural Wood Tall Three-Box Plant Shelf", price: "$60 NZD", alt: "Handmade tall natural wood plant shelf made of three stacked open boxes" },
+  { src: "/natural-wood-four-level-plant-stand.jpg", name: "Natural Wood Four-Level Plant Stand", price: "$70 NZD", alt: "Handmade natural wood plant stand with four square platforms at different heights" },
+  { src: "/long-timber-raised-garden-bed.jpg", name: "Long Timber Raised Garden Bed", price: "", alt: "Handmade long timber raised garden bed with young plants" },
 ];
 
 export default function Home() {
@@ -477,7 +487,7 @@ export default function Home() {
         <img src={item.src} alt={item.alt} loading="lazy" className="w-full h-auto object-cover" />
         <div className="px-5 pt-4 flex items-center justify-between gap-4">
           <h3 className="text-lg font-serif text-primary">{item.name}</h3>
-          <span className="text-base font-semibold text-[#3E1F00] whitespace-nowrap">{item.price}</span>
+          {item.price && <span className="text-base font-semibold text-[#3E1F00] whitespace-nowrap">{item.price}</span>
         </div>
         <a href="#contact" className="block px-5 pt-1 pb-4 text-xs uppercase tracking-widest text-accent hover:text-primary">
           Enquire to order →
